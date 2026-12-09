@@ -1,0 +1,27 @@
+# ===== ESP-IDF 构建产物 =====
+build/
+build_pre_merge/
+managed_components/
+
+# ===== 编译中间文件与固件 =====
+*.o
+*.a
+*.obj
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# ===== 配置备份 / 临时文件 =====
+sdkconfig.old
+*.bak
+*.tmp
+*.log
+
+# ===== IDE / 系统文件 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
